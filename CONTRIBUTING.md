@@ -1,5 +1,13 @@
-# Contributing
+# Contributing to Awesome GTA 6
 
-Suggest a tool with a working canonical URL, what players can do with it, supported platforms if relevant, and any cost or account requirements. Disclose your connection to a tool if you have one.
+Open an issue or a pull request for a working, directly relevant resource. One suggestion per pull request makes it easier to review.
 
-For calibration or performance claims, include the source and platform. For firsthand observations, include the console, game version, display model and settings. Avoid universal presets, spoilers, affiliate links, and unsupported claims that a fan tool is official.
+- Provide a direct canonical URL, a short description of the player task it solves, and the date you verified it.
+- State the source type (official documentation, independent testing, community tool, or guide), and note platform, language, account, or price limitations if relevant.
+- Disclose if you made it, work with the maker, or otherwise benefit from its inclusion.
+- Use a spoiler warning where appropriate and keep plot details out of the listing.
+- Link to the original project. Do not add affiliate links, mirrors, leaked materials, pirated downloads, or unverified release claims.
+- For performance or calibration claims, link the source and include the game version and test setup when available. Do not treat online estimates as panel measurements.
+- Check for duplicates and use the same comparison criteria for maintainers' tools and competing projects.
+
+Broken-link reports and factual corrections are welcome. Include the listing and a verified replacement URL if possible.
