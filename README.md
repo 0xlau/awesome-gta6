@@ -45,6 +45,7 @@ A curated, spoiler-light resource directory for **Grand Theft Auto VI**. Find of
 - [TotalGTA Completion Tracker](https://totalgta.com/gta-6-completion-tracker/) — Track progress in an interactive checklist.
 - [Allfound](https://allfound.app/about/) — A completion tracker designed around avoiding spoilers.
 - [PC Gamer cheat guide](https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/) — Look up the game's cheats and how they are unlocked.
+- [GTA 6 Cheats (gtacheats6)](https://gtacheats6.com/) — Free fan reference for all 61 cheats and unlock requirements; controller inputs are marked confirmed only when checked in-game.
 - [游民星空 GTA 6 攻略](https://www.gamersky.com/z/gta6/handbook/) — Chinese-language walkthrough and tips hub.
 
 ## Wiki, vehicles and music
