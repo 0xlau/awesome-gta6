@@ -44,6 +44,7 @@ A curated, spoiler-light resource directory for **Grand Theft Auto VI**. Find of
 - [PowerPyx 100% checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/) — Reference for required tasks and collectibles. **May contain spoilers.**
 - [TotalGTA Completion Tracker](https://totalgta.com/gta-6-completion-tracker/) — Track progress in an interactive checklist.
 - [Allfound](https://allfound.app/about/) — A completion tracker designed around avoiding spoilers.
+- [GTA 6 Companion](https://gta6companion.org/) — Mission checklist, trophy tracking and the full Leonida map in one browser tab; no account required.
 - [PC Gamer cheat guide](https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/) — Look up the game's cheats and how they are unlocked.
 - [游民星空 GTA 6 攻略](https://www.gamersky.com/z/gta6/handbook/) — Chinese-language walkthrough and tips hub.
 
