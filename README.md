@@ -24,6 +24,7 @@ A curated, spoiler-light resource directory for **Grand Theft Auto VI**. Find of
 | [GTA Stash printable map](https://gtastash.co.uk/map/print/) | Printing a paper reference rather than keeping a browser open. | Community project |
 | [VI Mapper](https://vimapper.com/) | Filtering points, sharing a pin, and tracking collectibles in your browser. | Maintainer's tool |
 | [VI Mapper Map Size](https://vimapper.com/map-size) | Comparing estimated distances and map scale; figures are not official measurements. | Maintainer's tool |
+| [Mappedia Leonida map and location index](https://mappedia.app/) | Looking up a named place by county on an original schematic map (approximate, not to scale), with the date each fact was last checked and its sources. | Community reference |
 
 ## HDR and accessibility
 
