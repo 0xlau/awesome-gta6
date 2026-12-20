@@ -55,6 +55,10 @@ A curated, spoiler-light resource directory for **Grand Theft Auto VI**. Find of
 - [GTA Base radio station player](https://www.gtabase.com/gta-6/radio-stations/) — Browse tracks by station in a community index.
 - [Spotify: GTA VI music experience](https://newsroom.spotify.com/2026-11-20/grand-theft-auto-vi-spotify/) — Spotify's own explanation of its GTA VI listening experience.
 
+## PC port performance
+
+- [PCPortTracker — Whiplash (DexNom) FPS tracker](https://pcporttracker.com/whiplash) — Sourced per-GPU FPS results and status for the Whiplash/DexNom compatibility layer; independent community tool, free to browse, no account, does not host game files. *Community tool; verified 2026-12-20.*
+
 ## Creator and developer tools
 
 - [VI Mapper Logo Generator](https://vimapper.com/logo-generator) — Style custom text and export a PNG for a fan project. *Maintainer's tool.*
