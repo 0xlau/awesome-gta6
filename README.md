@@ -24,6 +24,7 @@ A curated, spoiler-light resource directory for **Grand Theft Auto VI**. Find of
 | [GTA Stash printable map](https://gtastash.co.uk/map/print/) | Printing a paper reference rather than keeping a browser open. | Community project |
 | [VI Mapper](https://vimapper.com/) | Filtering points, sharing a pin, and tracking collectibles in your browser. | Maintainer's tool |
 | [VI Mapper Map Size](https://vimapper.com/map-size) | Comparing estimated distances and map scale; figures are not official measurements. | Maintainer's tool |
+| [GTA 6 Map (gta6map.me)](https://gta6map.me) | Browsing all six named Leonida regions, from Vice City to Mount Kalaga, and the real Florida places behind them. | Community tool |
 
 ## HDR and accessibility
 
